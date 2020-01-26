@@ -6,5 +6,6 @@ The robot can only collect banana when it comes from the high vertex to the low 
 
 
 methods:
+
 •	getLocation- return the location of the fruit on the graph. 
 •	getImage- return the image of the apple or banana
